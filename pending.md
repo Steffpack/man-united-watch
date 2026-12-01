@@ -1,0 +1,2 @@
+# Big finds waiting for tonight's summary
+- [2026-12-01 12:52 UTC] Wilcox leaves Man Utd director of football role. Sky Sports News understands Jason Wilcox has left the post amid a restructure of the football department above the head coach, less than three weeks after Pochettino's appointment; club had not yet confirmed. Source: Sky Sports https://www.skysports.com/football/news/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone
